@@ -1,1 +1,1 @@
-# Welcome to the EM 5.1 solution guide for Edge Routed Bridging fabrics
+# Welcome to the EM 5.1 hands-on lab solution guide
